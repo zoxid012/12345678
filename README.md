@@ -27,3 +27,4 @@ Fayl to'g'ri nomlangan — 0.5 ball
 Ma'lumot to'ldirilgan — 0.5 ball
 
 Commit izohi aniq va tushunarli — 0.5 ball
+# zoxid
